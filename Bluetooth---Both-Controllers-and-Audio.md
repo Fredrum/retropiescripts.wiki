@@ -1,0 +1,22 @@
+We'll just do ALSA as I was informed Retropie does not do PulseAudio.    
+
+### 1. Install bluealsa   (maybe later we build from source)    
+sudo apt install bluealsa    
+export LIBASOUND_THREAD_SAFE=0    
+/usr/bin/bluealsa -S &    
+
+### 2. Fiddling the system
+sudo adduser pi bluetooth    
+sudo nano /etc/systemd/system/bluetooth.target.wants/bluetooth.service    
+`ExecStart=/usr/lib/bluetooth/bluetoothd --noplugin=sap`    
+sudo systemctl daemon-reload    
+systemctl restart bluetooth    
+
+### 3. The weird part  
+Using the desktop gui or bluetoothctl Register and Pair both devices.  
+You should now also be able to Connect the DS4 controller.
+kill bluetoothd
+sudo bluetoothd -P sap -n &
+
+### 4. Connect and listen  
+And now you should also be able to Connect your Bluetooth headset or speaker using the desktop GUI or bluetoothctl.
