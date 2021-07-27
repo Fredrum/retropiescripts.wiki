@@ -1,4 +1,5 @@
 We'll just do ALSA as I was informed Retropie does not do PulseAudio.    
+The below instructions are a bit approximate for now.  
 
 ### 1. Install bluealsa   (maybe later we build from source)    
 sudo apt install bluealsa    
