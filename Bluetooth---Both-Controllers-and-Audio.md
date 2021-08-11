@@ -31,6 +31,17 @@ sudo bluetoothd -P sap -n &
 This setup seems to only work if I have a .asoundrc matching the device I want to use.
 So i have a couple and switch between them using a symbolic link.
 For example,   
+`pcm.!default {`  
+	`type plug`  
+	`slave.pcm {`  
+		`type bluealsa`  
+		`device "XX:XX:XX:XX:XX:XX"`  
+		`profile "a2dp"`  
+	`}`  
+`}`  
+`ctl.!default {`  
+`type bluealsa`  
+`}`  
 
 ### 5. Connect and listen  
 I could connect to the Controller with the Desktop GUI
