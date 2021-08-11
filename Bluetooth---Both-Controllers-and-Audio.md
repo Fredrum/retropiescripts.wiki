@@ -19,5 +19,12 @@ You should now also be able to Connect the DS4 controller. Then,
 pkill bluetoothd  
 sudo bluetoothd -P sap -n &
 
+`bluetoothd[2264]: Bluetooth daemon 5.50`
+`bluetoothd[2264]: Starting SDP server`
+`bluetoothd[2264]: Excluding (cli) sap`
+`bluetoothd[2264]: Bluetooth management interface 1.18 initialized`
+`bluetoothd[2264]: Endpoint registered: sender=:1.9 path=/org/bluez/hci0/A2DP/SBC/Source/1`
+`bluetoothd[2264]: Endpoint registered: sender=:1.9 path=/org/bluez/hci0/A2DP/SBC/Source/2`
+
 ### 4. Connect and listen  
 And now you should also be able to Connect your Bluetooth headset or speaker using the desktop GUI or bluetoothctl.
