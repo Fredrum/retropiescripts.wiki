@@ -28,7 +28,7 @@ sudo bluetoothd -P sap -n &
 
 
 ### 4. Set up resource file for audio device.
-My current setup only works if I have a .asoundrc matching the device I want to use.
+This setup seems to only work if I have a .asoundrc matching the device I want to use.
 So i have a couple and switch between them using a symbolic link.
 For example,   
 
