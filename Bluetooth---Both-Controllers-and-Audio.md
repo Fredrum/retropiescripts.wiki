@@ -16,7 +16,7 @@ systemctl restart bluetooth
 ### 3. The weird part  
 Using the desktop gui or bluetoothctl Register and Pair both devices.  
 You should now also be able to Connect the DS4 controller. Then,    
-kill bluetoothd  
+pkill bluetoothd  
 sudo bluetoothd -P sap -n &
 
 ### 4. Connect and listen  
