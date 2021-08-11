@@ -26,5 +26,25 @@ sudo bluetoothd -P sap -n &
 `bluetoothd[2264]: Endpoint registered: sender=:1.9 path=/org/bluez/hci0/A2DP/SBC/Source/1`
 `bluetoothd[2264]: Endpoint registered: sender=:1.9 path=/org/bluez/hci0/A2DP/SBC/Source/2`
 
-### 4. Connect and listen  
-And now you should also be able to Connect your Bluetooth headset or speaker using the desktop GUI or bluetoothctl.
+
+### 4. Set up resource file for audio device.
+My current setup only works if I have a .asoundrc matching the device I want to use.
+So i have a couple and switch between them using a symbolic link.
+For example, 
+`pcm.!default {`
+	`type plug`
+	`slave.pcm {`
+		`type bluealsa`
+		`device "XX:XX:XX:XX:XX:XX"`
+		`profile "a2dp"`
+	`}`
+`}`
+`ctl.!default {`
+`type bluealsa`
+`}`
+
+
+### 5. Connect and listen  
+I could connect to the Controller with the Desktop GUI
+but only managed to connect to my airpods using command line 'bluetoothctl'
+
